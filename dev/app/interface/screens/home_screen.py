@@ -1,8 +1,8 @@
 from kivy.lang.builder import Builder
 from kivy.uix.screenmanager import Screen
-from app.interface.widgets.nucleo_iten import Nucleo
-from app.interface.widgets.modalNucleo_iten import ModalNucleo
-from app.domain.services.nucleo_service import Nucleo_service
+from dev.app.interface.widgets.nucleo_iten import Nucleo
+from dev.app.interface.widgets.modalNucleo_iten import ModalNucleo
+from dev.app.domain.services.nucleo_service import Nucleo_service
 
 Builder.load_file('dev/app/interface/kvLang/HomePage.kv')
 

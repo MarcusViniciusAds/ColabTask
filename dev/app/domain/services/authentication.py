@@ -1,5 +1,5 @@
-from app.data.repositories.user_repository import Usee_repository
-from app.domain.entities.user import User
+from dev.app.data.repositories.user_repository import Usee_repository
+from dev.app.domain.entities.user import User
 
 class Auth_service: 
     def __init__(self):

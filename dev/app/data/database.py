@@ -1,7 +1,7 @@
 #from kivy.uix.filechooser import error
 #import os
 import sqlite3
-from app.domain.services.session import Session
+from dev.app.domain.services.session import Session
 
 
 class Database:

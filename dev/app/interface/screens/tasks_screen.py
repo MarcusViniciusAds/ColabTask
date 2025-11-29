@@ -1,10 +1,10 @@
 from kivy.lang.builder import Builder
 from kivy.uix.settings import text_type
 from kivy.uix.screenmanager import Screen
-from app.interface.widgets.modalTask_iten import ModalTask
-from app.interface.widgets.task_iten import Task
+from dev.app.interface.widgets.modalTask_iten import ModalTask
+from dev.app.interface.widgets.task_iten import Task
 
-Builder.load_file('dev/app/interface/kvLang/TasksPage.kv')
+Builder.load_file('dev/dev/app/interface/kvLang/TasksPage.kv')
 
 class TasksPage(Screen):
     def insertModal(self):

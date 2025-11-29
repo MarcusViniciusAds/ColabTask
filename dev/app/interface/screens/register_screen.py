@@ -1,6 +1,6 @@
 from kivy.uix.screenmanager import Screen
-from app.domain.useCases.register_user import useCase_registerUser
-from app.interface.widgets.poupError_iten import PopupError
+from dev.app.domain.useCases.register_user import useCase_registerUser
+from dev.app.interface.widgets.poupError_iten import PopupError
 
 class RegisterPage(Screen): 
 

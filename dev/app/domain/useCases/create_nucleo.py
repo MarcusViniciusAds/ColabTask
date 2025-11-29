@@ -1,4 +1,4 @@
-from app.domain.services.nucleo_service import Nucleo_service
+from dev.app.domain.services.nucleo_service import Nucleo_service
 
 class useCase_createNucleo:
     def __init__(self):

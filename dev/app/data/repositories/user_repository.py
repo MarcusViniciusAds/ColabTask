@@ -1,4 +1,4 @@
-from app.data.database import Database 
+from dev.app.data.database import Database 
 
 class Usee_repository:
     def __init__(self):

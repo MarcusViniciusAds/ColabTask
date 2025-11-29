@@ -1,5 +1,5 @@
-from app.data.database import Database
-from app.data.repositories.user_nucleo_repository import User_Nucleo_repository
+from dev.app.data.database import Database
+from dev.app.data.repositories.user_nucleo_repository import User_Nucleo_repository
 
 class Nucleo_repository:
     def __init__(self):

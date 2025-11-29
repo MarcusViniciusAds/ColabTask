@@ -2,11 +2,11 @@ from kivy.lang.builder import Builder
 
 from kivy.uix.screenmanager import Screen
 
-from app.domain.useCases.login_user import usecase_login
+from dev.app.domain.useCases.login_user import usecase_login
 
-from app.interface.widgets.poupError_iten import PopupError
+from dev.app.interface.widgets.poupError_iten import PopupError
 
-Builder.load_file("dev/app/interface/kvLang/LoginPage.kv")
+Builder.load_file("dev/dev/app/interface/kvLang/LoginPage.kv")
 
 class LoginPage(Screen):
     

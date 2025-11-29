@@ -1,4 +1,4 @@
-from app.domain.services.authentication import Auth_service
+from dev.app.domain.services.authentication import Auth_service
 
 class useCase_registerUser:
     def __init__(self):
